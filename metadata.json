@@ -1,0 +1,6 @@
+{
+  "name": "CampusFit",
+  "description": "Offline daily activity and water tracker for students with local SharedPreferences storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
